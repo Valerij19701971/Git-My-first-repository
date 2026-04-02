@@ -1,3 +1,7 @@
 body {
    background-color: #fbdcdc;
 }
+p {
+   font-size: 24px;
+   font-weight: 600;
+}
